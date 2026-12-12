@@ -1,19 +1,19 @@
 class Solution {
 public:
     vector<int> productExceptSelf(vector<int>& nums) {
-        int n = nums.size();
-        vector<int> ans(n);
-        ans[n - 1] = 1;
-        // sufix product
-        for (int i = n - 2; i >= 0; i--) {
-            ans[i] = ans[i + 1] * nums[i + 1];
+        vector<int> result(nums.size());
+        int sufProd = 1;
+        for (int i = nums.size() - 1; i >= 0; i--) {
+            result[i] = sufProd;
+            sufProd *= nums[i];
         }
-        // prefix product
-        int prefix = 1;
-        for (int i = 0; i < n; i++) {
-            ans[i] = ans[i] * prefix;
-            prefix *= nums[i];
+
+        int prefProd = 1;
+        for (int i = 0; i < nums.size(); i++) {
+            result[i] *= prefProd;
+            prefProd *= nums[i];
         }
-        return ans;
+
+        return result;
     }
 };
