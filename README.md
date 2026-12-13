@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Keertan-27/leetcode-problems/tree/master/0392-is-subsequence) |
 | [0796-rotate-string](https://github.com/Keertan-27/leetcode-problems/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Keertan-27/leetcode-problems/tree/master/1021-remove-outermost-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/Keertan-27/leetcode-problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/Keertan-27/leetcode-problems/tree/master/1903-largest-odd-number-in-string) |
 ## String Matching
 |  |
