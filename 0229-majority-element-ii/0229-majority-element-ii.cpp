@@ -3,7 +3,7 @@ public:
     vector<int> majorityElement(vector<int>& nums) {
         int n = nums.size();
         int cnt1 = 0, cnt2 = 0;
-        int elm1 = 0, elm2 = 0;
+        int elm1, elm2;
         for (int i = 0; i < n; i++) {
             if (cnt1 == 0 && elm2 != nums[i]) {
                 elm1 = nums[i];
@@ -34,7 +34,7 @@ public:
         if (cnt1 > n / 3) {
             ans.push_back(elm1);
         }
-        if (cnt2 > n / 3 && elm2 != elm1) {
+        if (cnt2 > n / 3) {
             ans.push_back(elm2);
         }
         return ans;
