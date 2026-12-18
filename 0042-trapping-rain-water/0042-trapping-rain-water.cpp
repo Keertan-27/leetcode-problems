@@ -2,26 +2,27 @@ class Solution {
 public:
     int trap(vector<int>& height) {
         int n = height.size();
-        int total = 0;
-        int lmax = 0, rmax = 0;
-        int left = 0, right = n - 1;
-        while (left <= right) {
-            if (height[left] <= height[right]) {
-                if (height[left] < lmax) {
-                    total += lmax - height[left];
+        int l = 0, r = n - 1;
+        int lMax = 0, rMax = 0;
+        int totalWater = 0;
+        while (l <= r) {
+            if (height[l] <= height[r]) {
+                if (height[l] < lMax) {
+                    totalWater += lMax - height[l];
                 } else {
-                    lmax = height[left];
+                    lMax = height[l];
                 }
-                left++;
+                l++;
             } else {
-                if (height[right] < rmax) {
-                    total += rmax - height[right];
+                if (height[r] < rMax) {
+                    totalWater += rMax - height[r];
                 } else {
-                    rmax = height[right];
+                    rMax = height[r];
                 }
-                right--;
+                r--;
             }
         }
-        return total;
+
+        return totalWater;
     }
 };
