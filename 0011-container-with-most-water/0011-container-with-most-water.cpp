@@ -5,7 +5,8 @@ public:
         int l = 0;
         int r = height.size() - 1;
         while (l < r) {
-            maxArea = max(maxArea, (r - l) * (min(height[l], height[r])));
+            int area = (r - l) * min(height[l], height[r]);
+            maxArea = max(maxArea, area);
             if (height[l] > height[r]) {
                 r--;
             } else {
