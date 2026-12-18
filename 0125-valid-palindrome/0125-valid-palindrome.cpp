@@ -4,11 +4,13 @@ public:
         int left = 0;
         int right = s.length() - 1;
         while (left < right) {
-            while (left < right && !isalnum(s[left])) {
+            if (left < right && !isalnum(s[left])) {
                 left++;
+                continue;
             }
-            while (left < right && !isalnum(s[right])) {
+            if (left < right && !isalnum(s[right])) {
                 right--;
+                continue;
             }
             if (tolower(s[left]) != tolower(s[right])) {
                 return false;
